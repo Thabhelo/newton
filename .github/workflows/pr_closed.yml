@@ -4,6 +4,9 @@ on:
   pull_request_target:
     types: [closed]
 
+permissions:
+  contents: read
+
 jobs:
   cancel-pr-workflows:
     name: Cancel in-progress PR workflows

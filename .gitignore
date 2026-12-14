@@ -73,3 +73,17 @@ docs/_static/viser/
 
 # Notebook checkpoints
 **/*.ipynb_checkpoints/
+
+# Local secrets and developer-specific agent settings
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.codex/auth.json
+.codex/config.toml
+.cursor/mcp.json
+.cursor/settings.local.json
